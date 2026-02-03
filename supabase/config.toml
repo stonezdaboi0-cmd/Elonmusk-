@@ -1,0 +1,4 @@
+project_id = "ojirfilkfxhqghxaqcvl"
+
+[functions.chat]
+verify_jwt = false
